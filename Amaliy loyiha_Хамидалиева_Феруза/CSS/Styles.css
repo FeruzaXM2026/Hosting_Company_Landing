@@ -1,0 +1,950 @@
+@font-face {
+    font-family: 'Rubik';
+    src: url('../Fonts/static/Rubik-Black.eot');
+    src:url('../Fonts/static/Rubik-Black.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-Black.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-Black.woff') format('woff'),
+       url('../Fonts/static/Rubik-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-BlackItalic.eot');
+    src:url('../Fonts/static/Rubik-BlackItalic.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-BlackItalic.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-BlackItalic.woff') format('woff'),
+       url('../Fonts/static/Rubik-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-Bold.eot');
+    src:url('../Fonts/static/Rubik-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-Bold.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-Bold.woff') format('woff'),
+       url('../Fonts/static/Rubik-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-BoldItalic.eot');
+    src:url('../Fonts/static/Rubik-BoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-BoldItalic.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-BoldItalic.woff') format('woff'),
+       url('../Fonts/static/Rubik-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-ExtraBold.eot');
+    src:url('../Fonts/static/Rubik-ExtraBold.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-ExtraBold.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-ExtraBold.woff') format('woff'),
+       url('../Fonts/static/Rubik-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-ExtraBoldItalic.eot');
+    src:url('../Fonts/static/Rubik-ExtraBoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-ExtraBoldItalic.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-ExtraBoldItalic.woff') format('woff'),
+       url('../Fonts/static/Rubik-ExtraBoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-Italic.eot');
+    src:url('../Fonts/static/Rubik-Italic.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-Italic.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-Italic.woff') format('woff'),
+       url('../Fonts/static/Rubik-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-Light.eot');
+    src:url('../Fonts/static/Rubik-Light.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-Light.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-Light.woff') format('woff'),
+       url('../Fonts/static/Rubik-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-LightItalic.eot');
+    src:url('../Fonts/static/Rubik-LightItalic.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-LightItalic.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-LightItalic.woff') format('woff'),
+       url('../Fonts/static/Rubik-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-Medium.eot');
+    src:url('../Fonts/static/Rubik-Medium.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-Medium.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-Medium.woff') format('woff'),
+       url('../Fonts/static/Rubik-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-MediumItalic.eot');
+    src:url('../Fonts/static/Rubik-MediumItalic.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-MediumItalic.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-MediumItalic.woff') format('woff'),
+       url('../Fonts/static/Rubik-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-Regular.eot');
+    src:url('../Fonts/static/Rubik-Regular.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-Regular.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-Regular.woff') format('woff'),
+       url('../Fonts/static/Rubik-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-SemiBold.eot');
+    src:url('../Fonts/static/Rubik-SemiBold.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-SemiBold.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-SemiBold.woff') format('woff'),
+       url('../Fonts/static/Rubik-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Rubik';
+    src:url('../Fonts/static/Rubik-SemiBoldItalic.eot');
+    src:url('../Fonts/static/Rubik-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+       url('../Fonts/static/Rubik-SemiBoldItalic.woff2') format('woff2'),
+       url('../Fonts/static/Rubik-SemiBoldItalic.woff') format('woff'),
+       url('../Fonts/static/Rubik-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+
+/* Core styles*/
+body {
+    margin: 0 auto;
+    font-family: 'Rubik', Helvetica, Arial, Lucida;
+}
+
+.container {
+    max-width: 1280px;
+    margin: auto;
+}
+
+.to-uppercase {
+    text-transform: uppercase;
+}
+
+.clearfix {
+    clear:both;
+}
+
+.subtitle {
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 0.87rem;
+    color: #ff8f00;
+    letter-spacing: 1px;
+    line-height: 1.5em;
+}
+
+.title {
+    font-weight: 500;
+    font-size: 2.37rem;
+    line-height: 1.4em;
+    color: #333;
+    padding-bottom: 0.62rem;
+    margin: 0;
+}
+
+.services__button {
+    color: #ffffff;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    letter-spacing: 1px;
+    font-size: 0.81rem;
+    text-transform: uppercase;
+    background-color: #2970fa;
+    padding: 0.87rem 2.37rem;
+    margin-top: 1.56rem;
+    cursor: pointer;
+}
+
+.general-button {
+    color: #ffffff;
+    border-radius: 5px;
+    border: 0;
+    letter-spacing: 1px;
+    font-size: 0.81rem;
+    background-color: #263547;
+    padding: 0.87rem 2.37rem;
+    box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.blur-line {
+    margin-left: 5px;
+    width: 60px;
+    height: 1px;
+    background-color: #ff8f00;
+    margin-top: 1.25rem;
+}
+
+/* Header section styles */
+.main-header {
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0px 3px 16px 0px rgb(0 0 0 / 10%);
+}
+
+.main-header .container {
+    display: flex;
+    align-items: center;
+}
+
+.title_container h1 {
+    width: 600px;
+    text-align: center;
+}
+
+.main-navigation__item {
+    display: inline-block;
+    padding: 0.62rem;
+}
+
+.main-navigation__item a {
+    color: #20292f;
+    text-decoration: none;
+    font-size: 0.93rem;
+    font-weight: 500;
+}
+
+.main-navigation__item a:hover {
+    color: #2ea3f2;
+}
+
+.main-navigation__item.active a {
+    color: #2ea3f2;
+}
+ 
+/* Hosting section styles */
+.hosting-banner {
+    background: url(../Images/Oboy/hosting-company-01.png), linear-gradient(237deg, #46b3ff 0%, #0752fe 100%);
+    background-size: contain;
+    background-position: center bottom 0px;
+    padding-top: 6.25rem;
+    padding-bottom: 10vw;
+    background-repeat: no-repeat;
+}
+.hosting-section {
+    padding: 6.25rem 6.25rem;
+    display: flex;     
+}
+
+.hosting-section > div {
+    flex: 1; 
+}
+
+.hosting-section__image img {
+    width: 100%;
+    height: auto;
+}
+
+.info {
+     color: #fff;
+     text-shadow: 0em 0.1em 2em rgba(0, 0, 0, 0.4);
+}
+
+.hosting-section__donec {
+    line-height: 1.7rem;
+}
+
+.hosting-section__premium {
+    font-weight: 500;
+    font-size: 3.25rem;
+    line-height: 1.2em;
+}
+
+.hosting-section__action {
+    margin-top: 0.18rem;
+    color: #ffffff;
+    background-color: #263547;
+    border-width: 0px;
+    border-radius: 5px;
+    letter-spacing: 1px;
+    font-size: 0.81rem;
+    padding: 18px 30px;
+    cursor: pointer;
+}
+
+/* Net section styles */
+.net-section {
+   padding: 0rem 6.87rem 3.37rem;
+   display: flex;
+}
+
+.net-section__item {
+    font-size: 1.75rem;
+    text-align: center;
+    padding: 0.31rem 0.62rem;
+    margin-right: 30px;
+    font-size: 0;
+    font-weight: 500;
+}
+
+.net-section__text {
+    display: inline-block;
+    margin-left: 2px;
+    color: rgba(0, 0, 0, 0.4);
+    font-size: 0.87rem;
+}
+
+.net-section__dot {
+    color: #2970fa;
+    font-size: 0.18rem;
+    margin-right: -3px; 
+}
+
+.net-section__net {
+    color: #000000;
+    font-weight: bold;
+    font-size: 1.75rem;
+}
+
+/* Services section */
+.services {
+    display: flex;
+    padding-top: 6.25rem;
+}
+
+.services__box {
+    width: 60%;
+}
+ 
+.services-info__card {
+    padding-left: 6.25rem;
+    width: 100%;
+}
+
+.services__cards-1 {
+    display: flex;
+}
+
+.services__cards-2 {
+    width: 25%;
+    margin-left: 5%;
+    display: flex;
+    flex-direction: column;
+}
+
+.services__cards-1, .services__cards-2  p {
+    color: #666;
+}
+
+.distance-1 {
+    margin-left: 4.37rem;
+    margin-top: 9.37rem;
+    width: 40%;
+    line-height: 2rem;
+}
+
+.distance-2 {
+    width: 40%;
+    margin-left: 5rem;
+    line-height: 2rem;
+}
+
+.distance-3 {
+    margin-top: 0.62rem;
+    margin-bottom: 3.12rem;
+    line-height: 2rem;
+}
+
+.distance-4 {
+    margin-top: 3.12rem;
+    line-height: 2rem;
+}
+
+.click {
+    color: #2970fa;
+    letter-spacing: 1px;
+    font-size: 0.81rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Features section */
+.features-box1 {
+    padding-top: 12.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.features-box1 p {
+    line-height: 2rem;
+}
+
+.features-info, .features-imag {
+    width: 40%;
+}
+
+.features-info p {
+    color: #666;
+}
+
+.features-imag img {
+    width: 80%;
+    padding-left: 3rem;
+}
+
+.line {
+    margin: 2rem 13rem;
+    width: 70%;
+    height: 2px;
+    background-color: #F0F0F0;
+}
+
+.features-box2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.features-box2__item {
+    display: flex;
+    width: 26%;
+    padding: 1.25rem;
+}
+
+.features-box2__item > p {
+    line-height: 1.5rem;
+    color: #666;
+}
+
+.features-box2__item img {
+    padding-right: 0.62rem;
+}
+
+/* Pricing section */
+.pricing {
+    background: url(../Images/Oboy/hosting-company-01.png), linear-gradient(180deg, #ffffff 0%, #eaf7ff 100%);
+    background-size: contain;
+    background-position: center bottom 0px;
+    padding-bottom: 10vw;
+    background-color: #eef9ff;
+    background-repeat: no-repeat;
+}
+
+.pricing-title {
+    text-align: center;
+    padding-top: 7rem;
+    margin-bottom: 5rem;
+}
+
+.pricing-title__items {
+    display: flex;
+    margin-left: 3rem;
+    margin-right: 3rem;
+    justify-content: space-evenly;
+}
+
+.pricing-title__item {
+    width: 22rem;
+    height: 35rem;
+    border-radius: 1rem;
+    background-color: #ffffff;
+}
+
+.another {
+    padding-left: 2rem;
+    padding-top: 1rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-left: 4rem;
+}
+
+.pricing-title__1 {
+    color: #FF8F00;
+}
+
+.pricing-title__2 {
+    color: #3477FB;
+}
+
+.pricing-title__3 {
+    color: #29CF8D;
+}
+
+.pricing-total {
+    display: flex;
+    margin-bottom: 1rem;
+    margin-left: 4rem;
+    margin-top: 2rem;
+}
+
+.pricing-ul {
+    margin-top: 0;
+}
+
+.dollar {
+    font-size: 1.25rem;
+    color: #635651;
+}
+
+.sum {
+    font-family: 'Rubik';
+    font-size: 3.12rem;
+}
+
+.slash {
+    margin-top: 2rem;
+    color: #635651;
+}
+
+.picing-line {
+    background-color: #F0F0F0;
+    height: 1px;
+}
+
+.top {
+    color: #666666;
+    padding-top: 1.6rem;
+}
+
+.pricing-info__color {
+    color: #CCCDD1;
+}
+
+.pricing-button__1 {
+    color: #FF8F00;
+    border: none;
+    background-color: rgba(255, 143, 0, 0.1);
+    width: 9rem;
+    font-size: 0.81rem;
+    border-radius: 0.5rem;
+    margin-left: 5rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.pricing-button__2 {
+    color: #ffffff;
+    border: none;
+    background-color: #2970fa;
+    width: 9rem;
+    font-size: 0.81rem;
+    border-radius: 0.5rem;
+    margin-left: 5rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.pricing-button__3 {
+    color: #29cf8d;
+    border: none;
+    background-color: #E9FAF3;
+    width: 9rem;
+    font-size: 0.81rem;
+    font-weight: 700;
+    border-radius: 0.5rem;
+    margin-left: 5rem;
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: center;
+    cursor: pointer;
+}
+
+.dot-color1::marker {
+    color: #FF8F00;
+}
+
+.dot-color2::marker {
+    color: #3477FB;
+}
+
+.dot-color3::marker {
+    color: #29CF8D;
+}
+
+/* Management section */
+.managment {
+    display: flex;
+    justify-content: center;
+    padding-top: 5rem;
+}
+
+.managment-box1, .managment-box2 {
+    width: 40%;
+}
+
+.managment-item {
+    display: flex; 
+}
+
+.managment-item p {
+   line-height: 1.7rem;
+   color: #666;
+}
+
+.managment-img img {
+    width: 100%;
+    height: auto;
+    padding-left: 3.12rem;
+}
+
+.managment-item__img {
+    padding-top: 0.5rem;
+    padding-right: 0.62rem;
+}
+
+/* Expert section */
+.expert-img__top {
+    margin-top: 6.25rem;
+    position: relative;
+    background-image: url(../Images/Oboy/hosting-company-02.png), linear-gradient(150deg, #ffba61 0%, #ffe970 100%);
+    background-size: contain;
+    background-position: center top;
+    padding-top: 15vw;
+    padding-bottom: 8vw;
+    background-repeat: no-repeat;
+}
+
+.expert-info {
+    padding-top: 6.25rem;
+    text-align: center;
+    text-shadow: 0em 0.1em 2em rgba(0, 0, 0, 0.4);
+}
+
+.expert-info__subtitle {
+   color: #fff;
+   font-size: 3.25rem;
+   line-height: 1.2em;
+   padding-bottom: 0.62rem;
+   margin: 0;
+}
+
+.expert-text  {
+    width: 50%;
+    padding-left: 18.7rem;
+    color: #fff;
+}
+
+.shadow-button {
+    margin-left: 3.12rem;
+    box-shadow: 0px 20px 30px 0px rgba(41, 112, 250, 0.2);
+}   
+
+/* Setup section */
+.setup {
+    display: flex;
+    justify-content: center;
+    padding: 6.25rem 0rem;
+}
+
+.setup-image img {
+    width: 100%;
+    height: auto;
+    padding-left: 3.12rem;
+}
+
+.setup-image, .setup-info {
+    width: 40%;
+}
+
+.setup-info {
+    margin-left: 6.25rem;
+}
+
+.setup-info p {
+    line-height: 2em;
+    margin: 0;
+    color: #666;
+}
+
+.setup-button {
+    box-shadow: 0px 20px 30px 0px rgba(41, 112, 250, 0.2);
+}
+
+.click-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.click-list li {
+  position: relative;
+  padding-left: 2.18rem;
+  margin-bottom: 0.93rem;
+  font-family: sans-serif;
+  font-size: 1rem;
+  line-height: 3em;
+  color: #666;
+}
+
+.click-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-55%);
+  width: 22px;
+  height: 22px;
+  background-color: #ff9800;
+  border-radius: 50%;
+}
+
+.click-list li::after {
+  content: "";
+  position: absolute;
+  left: 8px; 
+  top: 50%;
+  transform: translateY(-70%) rotate(45deg); 
+  width: 5px;
+  height: 10px;
+  border-right: 2px solid #fff; 
+  border-bottom: 2px solid #fff;
+}
+
+/* Customer section */
+.customer {
+   padding: 3.12rem 0rem;
+}
+
+.customer-info {
+    text-align: center;
+}
+
+.testimonial-cards {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+  background-color: #ffffff;
+  margin-top: 3.12rem;
+  border-radius: 1.5rem;
+  padding: 1.25rem 0.18rem;
+  width: 20%;
+  position: relative;
+  box-shadow: 0px 90px 160px 0px rgba(0, 0, 0, 0.06);
+} 
+
+.testimonial-card > p {
+    color: #666;
+}
+
+.author-role {
+    color: #666;
+}
+
+.testimonial-card__avatar {
+    padding-left: 5rem;
+    margin: 0px;
+}
+
+.testimonial-card__avatar img {
+  width: 50%;
+  border-radius: 50%; 
+  box-shadow: 0px 20px 40px 0px rgba(0, 0, 0, 0.1);
+}
+
+.testimonial-card p {
+    position: relative;
+    line-height: 2em;
+    text-align: center; 
+    z-index: 3;
+}
+
+.card-img {
+    position: absolute;
+    bottom: 2px;
+    left: 50px;
+    z-index: 2;
+}
+
+.testimonial-author {
+    position: relative;
+    text-align: center;
+    padding-top: 1.25rem;
+    z-index: 4;
+}
+
+.author-name, .author-role {
+    margin: 0;
+}
+
+/* Guaranteed section */
+.guaranteed {
+    margin-top: 6.25rem;
+}
+
+.guaranteed h3 {
+    text-align: center;
+    margin-bottom: 1.25rem;
+}
+
+.guaranteed-cards {
+    display: flex;
+    justify-content: center;
+}
+
+.guaranteed-card {
+    width: 30%;
+    padding: 40px;
+    margin: 2%;
+    position: relative;
+    border-radius: 1.5rem;
+}
+
+.card-fon1 {
+    background-image: url(../Images/Oboy/hosting-company-06.png), linear-gradient(237deg, #46b3ff 0%, #0752fe 100%);
+    background-size: cover;
+    color: #ffffff;
+    line-height: 1.5rem;
+}
+
+.card-fon2 {
+    background-image: url(../Images/Oboy/hosting-company-07-1.png), linear-gradient(150deg, #ffba61 0%, #ffdc71 100%);
+    background-size: cover;
+    color: #ffffff;
+     line-height: 1.5rem;
+}
+
+/* Free Hosting section */
+.free-hosting {
+    margin-top: 6.25rem;
+    background-size: contain;
+    background-position: center top;
+    background-image: url(../Images/Oboy/hosting-company-11.png), linear-gradient(237deg, #46b3ff 0%, #0752fe 100%);
+    padding-top: 20vw;
+    padding-bottom: 10vw;
+    background-repeat: no-repeat;
+}
+
+.free-hosting__info {
+    max-width: 700px;
+    text-align: center;
+    margin-top: 3.12rem;
+    margin-left: auto;
+    margin-right: auto;
+    color: #fff;
+    text-shadow: 0em 0.1em 2em rgba(0, 0, 0, 0.4);
+}
+
+.free-hosting__info > h2 {
+    font-size: 3.25rem;
+    margin: 10px 0px;
+}
+
+.free-hosting__info > p {
+    line-height: 2rem;
+}
+
+/* Footer section */
+.main-footer {
+    background-color: #1f1f1f;
+}
+
+.footer-box {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.93rem 1.87rem;
+}
+
+.et-social-icons {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.et-social-icons a {
+    color: #666;
+    text-shadow: 0 0;
+    margin-right: 0.93rem;
+    cursor: pointer;
+}
+
+.et-social-icon a i {
+    font-size: 1.5rem;
+    transition: color .3s ease;
+}
+
+.et-social-icons a:hover i {
+    color: #2ea3f2;
+}
+
+.footer-box p {
+    color: #666;
+}
+
+.footer-box a {
+    color: #666;
+    font-weight: 700;
+    font-size: 0.87rem;
+    text-decoration: none;
+    transition: all .5s ease-in-out;
+}
+
+span:hover a {
+    opacity: .7;
+    color: #666;
+}
